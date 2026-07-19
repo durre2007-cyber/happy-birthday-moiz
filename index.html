@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+<div class="screen" id="passcode-screen">
+
+  <div class="background-glow"></div>
+
+  <div class="card">
+    <h1>Happy Birthday<br><span class="mon-coeur">Mon Cœur</span></h1>
+
+    <p class="subtitle">
+      Before you enter your birthday surprise,<br>
+      there's one memory only we know.
+    </p>
+
+    <p class="question">
+      Enter the passcode.
+    </p>
+
+    <input
+      type="password"
+      id="passcode"
+      maxlength="4"
+      placeholder="••••"
+    >
+
+    <button id="unlockBtn">
+      Unlock My Heart ✨
+    </button>
+
+    <p id="message"></p>
+
+  </div>
+
+</div>
+    <div class="screen" id="access-screen" style="display:none;">
+
+  <div class="card">
+
+    <h1>ACCESS GRANTED</h1>
+
+    <p class="subtitle">
+      Unlocking your birthday surprise...
+    </p>
+
+    <div class="loading-bar">
+      <div class="loading-fill"></div>
+    </div>
+  </div>
+  </div>
+<!-- Bouquet Screen -->
+<div class="screen" id="bouquet-screen" style="display:none;">
+
+  <div class="card">
+
+    <h1>A Bouquet Made Only & Only For You 🌹</h1>
+
+    <p class="subtitle">
+      Because honestly...
+      <br><br>
+      Who needs roses when you've got me? ❤️
+    </p>
+
+    <div class="bouquet">
+
+  <div class="leaf leaf1"></div>
+  <div class="leaf leaf2"></div>
+  <div class="leaf leaf3"></div>
+
+  <div class="photo photo1"></div>
+  <div class="photo photo2"></div>
+  <div class="photo photo3"></div>
+  <div class="photo photo4"></div>
+  <div class="photo photo5"></div>
+
+<div class="bouquet-stem"></div>
+</div>
+
+    <button id="cameraBtn">
+      Continue 📸
+    </button>
+  </div>
+</div>
+<!-- Camera Screen -->
+
+<div class="screen" id="camera-screen" style="display:none;">
+
+  <div class="card">
+
+    <h1>Smile, please. 📸</h1>
+
+    <p class="subtitle">
+      Just one picture...
+    </p>
+
+    <div class="camera-icon">
+      📷
+    </div>
+
+    <button id="takePhotoBtn">
+      Take Photo ✨
+    </button>
+
+  </div>
+
+</div>
+    <!-- Flash Screen -->
+
+<div class="screen" id="flash-screen" style="display:none;">
+
+  <div class="flash"></div>
+
+</div>
+    <!-- Photo Screen -->
+
+<div class="screen" id="photo-screen" style="display:none;">
+
+  <div class="card">
+
+    <div class="moiz-photo"></div>
+
+    <h2>Yep...</h2>
+
+    <p class="subtitle">
+      Still the most handsome. ❤️
+    </p>
+
+    <button id="letterBtn">
+      Continue ❤️
+    </button>
+
+  </div>
+
+</div>
+  </body>
+</html>
+<!-- Letter Screen -->
+
+<div class="screen" id="letter-screen" style="display:none;">
+
+  <div class="card letter-card">
+
+    <h1>Happy Birthday, My Heart ❤️</h1>
+
+    <div class="letter-text">
+<p>You’re a gem… a gem that I want to keep forever. You’re the only decision I’ve ever made that I’ve never regretted. With you, a completely different side of me comes out—a side I never even knew existed.</p>
+
+<p>Thank you for always, always being there for me, whether it’s 3 p.m. or 3 a.m. Thank you for being my safe space, my comfort, and my human diary. There’s nothing in this world that would EVER make me want to leave you. You’re the reason I’ve always ended every call with a smile.</p>
+
+<p>Thank you for making my life 10x more beautiful. Honestly, there are a million things I want to thank you for, but space kam par jayegi… so, thank you for everything. ❤️</p>
+
+<p>I know life has been throwing a lot of ups and downs our way, but I hope you always remember that you’ll never have to face them alone. I’ll always be by your side.</p>
+
+<p>If life repeated itself a million times, I’d still choose to fall in love with you every single time. Without a second thought, it would always be you. ❤️</p>
+
+<p>And InshAllah, one day we’ll be together because obviously tumhare jaisey deedh ko mujhy hi sudhaarna hai. There’s one line that I want to dedicate to you:</p>
+
+<p><em>"Take my hand, take my whole life too. For I can’t help falling in love with you."</em></p>
+
+<p>Because I actually can’t stop falling in love with you more and more every day.</p>
+
+<p>I miss you a lot. Can’t wait to meet you in person.</p>
+
+<p><strong>I love you, Moiz—today, tomorrow, and forever.</strong></p>
+
+<p><strong>Happy Birthday once again, my 11:11. ❤️</strong></p>
+
+    </div>
+
+    <p id="finalWish" class="final-wish">
+      I hope every birthday from now on is one I get to celebrate with you. 🤍
+    </p>
+
+    <button id="endBtn">
+      ✨ Until the next birthday... ❤️
+    </button>
+
+  </div>
+
+</div>
+<!-- Final Screen -->
+
+<div class="screen" id="final-screen" style="display:none;">
+
+  <div class="card">
+
+    <h1>🤍</h1>
+
+    <h2>Made with all my love,<br>just for you.</h2>
+
+    <p class="subtitle" id="kajuSignature">
+  — Kaju ❤️
+</p>
+
+  </div>
+
+</div>
+<script src="./script.js"></script>
+
+</body>
+</html>
